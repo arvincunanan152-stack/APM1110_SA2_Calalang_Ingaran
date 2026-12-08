@@ -12,19 +12,6 @@ Analysis of the UCI Abalone dataset (probability distributions, joint/conditiona
 | `APM1110_SA2_Calalang_Ingaran.pdf` | Knitted PDF report |
 | `abalone.data` | Dataset ([UCI Abalone](https://archive.ics.uci.edu/dataset/1/abalone)) |
 
-## How to run
-
-1. Put both files in the same folder.
-2. Open the `.Rmd` file in RStudio.
-3. Click **Knit** to PDF (or run `rmarkdown::render("APM1110_SA2_Calalang_Ingaran.Rmd")`).
-
-## Requirements
-
-- R and RStudio
-- `knitr` and `rmarkdown` packages: `install.packages(c("knitr", "rmarkdown"))`
-- A LaTeX installation for PDF output, such as TinyTeX: `tinytex::install_tinytex()`
-
-All simulations use `set.seed(1110)`, so results are reproducible.
 
 ## Dataset citation
 
